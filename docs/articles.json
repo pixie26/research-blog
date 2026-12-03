@@ -1,6 +1,15 @@
 [
   {
     "category": "daily",
+    "date": "2026-12-04",
+    "title": "全球市场早报｜12月4日：美股震荡收平，港股看尾盘调仓",
+    "url": "https://pixie26.github.io/research-blog/articles/daily/2026-12-04/",
+    "revision": 1,
+    "publishedAt": "2026-12-03T23:50:41.912400+00:00",
+    "body_sha256": "0857e9322db055e27cafd52da1a0d58620d4295f7177e9c478b7e7f100c76d70"
+  },
+  {
+    "category": "daily",
     "date": "2026-12-03",
     "title": "全球市场早报｜2026-12-03",
     "url": "https://pixie26.github.io/research-blog/articles/daily/2026-12-03/",
