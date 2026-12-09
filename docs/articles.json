@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2026-12-09",
+    "title": "12 月 9 日｜买方研究｜信用债成交深度与亚洲指数集中度",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-09/",
+    "revision": 1,
+    "publishedAt": "2026-12-09T06:08:01.800727+00:00",
+    "body_sha256": "461f5ea036b18418ca42439b668ce381d474eabb93be3a695c1b2f521e8bdcdc"
+  },
+  {
     "category": "sell-side",
     "date": "2026-12-09",
     "title": "卖方研究札记｜12 月 9 日：日韩如何分开看盈利与波动率",
