@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2026-12-10",
+    "title": "12 月 10 日｜买方研究｜加息与 AI 融资收紧，是两种风险",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-10/",
+    "revision": 1,
+    "publishedAt": "2026-12-10T06:00:52.331840+00:00",
+    "body_sha256": "0fadd7ce8225b362e36b93e0447b55ae72332897a520350b53875e989874672c"
+  },
+  {
     "category": "sell-side",
     "date": "2026-12-10",
     "title": "12 月 10 日｜卖方研究｜跨年融资与 QIS 的两类风险",
