@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2026-12-11",
+    "title": "12 月 11 日买方研究｜增长还在，盈利开始分化",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-11/",
+    "revision": 1,
+    "publishedAt": "2026-12-11T06:06:21.515802+00:00",
+    "body_sha256": "ac4d6db667a28018ca5db5b4e77e56e22318360b017943cac9ff5df02188c826"
+  },
+  {
     "category": "sell-side",
     "date": "2026-12-11",
     "title": "12 月 11 日｜卖方研究｜加息周期下，区分方向敞口和尾部风险",
