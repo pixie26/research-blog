@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2026-12-14",
+    "title": "12 月 14 日买方研究｜AI 反弹先看信用，分散先看因子",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-14/",
+    "revision": 1,
+    "publishedAt": "2026-12-14T06:05:42.435788+00:00",
+    "body_sha256": "e709e10a95f306923bf1ca067c836bb2c98ad4b08e422e61ae8d61a115ca268c"
+  },
+  {
     "category": "sell-side",
     "date": "2026-12-14",
     "title": "12 月 14 日卖方研究｜美股进入移仓周，别把基差当成融资压力",
