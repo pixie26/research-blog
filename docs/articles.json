@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2026-12-15",
+    "title": "12 月 15 日买方研究｜AI 供给松动，盈利与融资分开看",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-15/",
+    "revision": 1,
+    "publishedAt": "2026-12-15T05:59:23.967332+00:00",
+    "body_sha256": "d3ee76b666be38ddd5e003d1fb5f57cb1a0d00846a556bd2f6e6d28a4a02c4b4"
+  },
+  {
     "category": "sell-side",
     "date": "2026-12-15",
     "title": "12 月 15 日卖方研究｜指数对冲先防相关性跳升",
