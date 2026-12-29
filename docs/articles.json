@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2026-12-29",
+    "title": "AI风险跨资产集中，日本寿险降低外汇对冲",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-29/",
+    "revision": 1,
+    "publishedAt": "2026-12-29T06:00:09.733073+00:00",
+    "body_sha256": "61be85cf34f0420dde39153667490f21f8420abc83d9f0d7852082fdb51e3c14"
+  },
+  {
     "category": "sell-side",
     "date": "2026-12-29",
     "title": "GPIF暂不改战略配置，日元不能押注万亿资金回流",
