@@ -1,5 +1,21 @@
 [
   {
+    "category": "daily",
+    "date": "2026-12-31",
+    "title": "全球市场早报｜12月31日：Fed偏鹰，SPX跌入负Gamma区间，网络安全逆势上涨",
+    "url": "https://pixie26.github.io/research-blog/articles/daily/2026-12-31/",
+    "revision": 1,
+    "publishedAt": "2026-12-31T07:30:00+08:00"
+  },
+  {
+    "category": "daily",
+    "date": "2026-12-30",
+    "title": "全球市场早报｜12月30日：芯片再跌，养老金买盘下调，Gamma缓冲减弱",
+    "url": "https://pixie26.github.io/research-blog/articles/daily/2026-12-30/",
+    "revision": 1,
+    "publishedAt": "2026-12-30T07:30:00+08:00"
+  },
+  {
     "category": "buy-side",
     "date": "2026-12-30",
     "title": "欧洲AI算力扩建与私募信贷集中度",
