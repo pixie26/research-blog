@@ -1,6 +1,15 @@
 [
   {
     "category": "buy-side",
+    "date": "2026-12-30",
+    "title": "欧洲AI算力扩建与私募信贷集中度",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-30/",
+    "revision": 1,
+    "publishedAt": "2026-12-30T06:01:56.878900+00:00",
+    "body_sha256": "c4beda67b869b7d7ea73122cc3125aa0fc254639cc3ce9aa0cbaea4a5611c679"
+  },
+  {
+    "category": "buy-side",
     "date": "2026-12-29",
     "title": "AI风险跨资产集中，日本寿险降低外汇对冲",
     "url": "https://pixie26.github.io/research-blog/articles/buy-side/2026-12-29/",
