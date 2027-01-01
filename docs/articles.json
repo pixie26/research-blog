@@ -1,5 +1,14 @@
 [
   {
+    "category": "buy-side",
+    "date": "2027-01-01",
+    "title": "美国非工资用工成本仍有黏性",
+    "url": "https://pixie26.github.io/research-blog/articles/buy-side/2027-01-01/",
+    "revision": 1,
+    "publishedAt": "2027-01-01T06:05:17.633563+00:00",
+    "body_sha256": "b6662b86d2e14cbd2a746a23003fcc599a5b98b17ab4646a96e40409cea5c259"
+  },
+  {
     "category": "sell-side",
     "date": "2027-01-01",
     "title": "中港内需压力未退，韩国增长与通胀分化",
